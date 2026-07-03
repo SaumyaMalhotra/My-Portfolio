@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saumya Malhotra | Data Analyst &amp; Aspiring Data Scientist</title>
+    <meta name="description" content="Portfolio of Saumya Malhotra - Data Analyst and Aspiring Data Scientist. B.Tech CSE at IITM Delhi. Expert in Python, SQL, Tableau, and Machine Learning.">
+    <meta name="author" content="Saumya Malhotra">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main Navigation">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Home">SM</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="Saumya_Malhotra_Resume_.pdf" download class="btn btn-primary btn-sm">Resume</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO -->
+        <section id="home" class="hero section">
+            <div class="container hero-wrapper">
+                <div class="hero-content">
+                    <div class="hero-badge reveal">
+                        <span class="status-dot"></span>
+                        Available for internships &amp; opportunities
+                    </div>
+                    <p class="subtitle reveal reveal-delay-1">Hi, I am</p>
+                    <h1 class="title reveal reveal-delay-2">Saumya Malhotra.</h1>
+                    <h2 class="role reveal reveal-delay-3">
+                        <span class="role-text" id="roleTyping"></span><span class="cursor-blink">|</span>
+                    </h2>
+                    <p class="description reveal reveal-delay-3">
+                        Final-year B.Tech CSE student at IITM Delhi with hands-on experience in
+                        <strong>data analysis</strong>, <strong>machine learning</strong>, and
+                        <strong>statistical modelling</strong>. I turn raw data into powerful business insights.
+                    </p>
+                    <div class="hero-cta reveal reveal-delay-3">
+                        <a href="#projects" class="btn btn-primary btn-large" id="viewWorkBtn">View My Work <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+                        <a href="https://github.com/SaumyaMalhotra" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-large" id="githubBtn">GitHub Profile</a>
+                    </div>
+                    <div class="hero-stats reveal reveal-delay-3">
+                        <div class="stat-item">
+                            <span class="stat-num">3+</span>
+                            <span class="stat-label">ML Projects</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-num">5+</span>
+                            <span class="stat-label">Tech Skills</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-num">2027</span>
+                            <span class="stat-label">Graduating</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual reveal reveal-delay-2" aria-hidden="true">
+                    <div class="hero-card-stack">
+                        <div class="data-card card-1">
+                            <div class="card-header">
+                                <span class="card-dot cdred"></span>
+                                <span class="card-dot cdyellow"></span>
+                                <span class="card-dot cdgreen"></span>
+                                <span class="card-title-mono">churn_model.py</span>
+                            </div>
+                            <div class="card-body">
+                                <div class="code-line"><span class="code-purple">import</span> pandas <span class="code-purple">as</span> pd</div>
+                                <div class="code-line"><span class="code-purple">from</span> sklearn <span class="code-purple">import</span> RF</div>
+                                <div class="code-line"><span class="code-blue">model</span> = RF(n_estimators=<span class="code-green">100</span>)</div>
+                                <div class="code-line"><span class="code-blue">accuracy</span> = <span class="code-green">0.942</span></div>
+                            </div>
+                        </div>
+                        <div class="data-card card-2">
+                            <div class="mini-chart">
+                                <div class="bar" style="--h:45%"></div>
+                                <div class="bar" style="--h:72%"></div>
+                                <div class="bar" style="--h:55%"></div>
+                                <div class="bar" style="--h:88%"></div>
+                                <div class="bar" style="--h:63%"></div>
+                                <div class="bar" style="--h:91%"></div>
+                                <div class="bar" style="--h:76%"></div>
+                            </div>
+                            <p class="card-metric-label">Model Accuracy</p>
+                            <p class="card-metric-value">94.2%</p>
+                        </div>
+                        <div class="data-card card-3">
+                            <p class="donut-label">Top Skills</p>
+                            <div class="skill-pills-mini">
+                                <span>Python</span><span>SQL</span><span>Tableau</span><span>ML</span><span>Streamlit</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator" aria-label="Scroll down">
+                <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about section bg-light">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">About Me</h2>
+                </div>
+                <div class="about-content">
+                    <div class="about-text reveal">
+                        <p>Hello! I am <strong>Saumya Malhotra</strong>, a final-year Computer Science Engineering undergraduate at <strong>Indraprastha Institute of Technology and Management (IITM), Delhi</strong>.</p>
+                        <p>I specialize in transforming raw data into meaningful business insights using <strong>Python, SQL, and Tableau</strong>. My work spans the full analytics-to-data-science spectrum from descriptive reporting and EDA to <strong>predictive modelling and deployment</strong>.</p>
+                        <p>I have built and deployed <strong>three end-to-end ML projects</strong> covering regression, classification, and exploratory analysis, including data cleaning, feature engineering, model evaluation, and dashboard delivery.</p>
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <span class="hi-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.6 1.35h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6 6l.92-.92a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg></span>
+                                <span>+91 8287939367</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="hi-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+                                <span>saumyamalhotra931@gmail.com</span>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="hi-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                                <span>Delhi, India</span>
+                            </div>
+                        </div>
+                        <div class="about-actions">
+                            <a href="https://www.linkedin.com/in/saumyamalhotra22/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="linkedinBtn">LinkedIn</a>
+                            <a href="https://github.com/SaumyaMalhotra" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="githubAboutBtn">GitHub</a>
+                        </div>
+                    </div>
+                    <div class="about-image reveal reveal-delay-1">
+                        <div class="img-wrapper">
+                            <img src="images/sm3.jpeg" alt="Saumya Malhotra" class="profile-image" loading="lazy">
+                            <div class="img-glow"></div>
+                        </div>
+                        <div class="image-badge">B.Tech CSE &middot; 2023-2027</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Technical Skills</h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-category reveal">
+                        <div class="skill-cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+                        <h3>Data Analysis &amp; Statistics</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">Excel</span>
+                            <span class="skill-tag">Statistical Analysis</span>
+                            <span class="skill-tag">EDA</span>
+                            <span class="skill-tag">A/B Testing</span>
+                            <span class="skill-tag">Hypothesis Testing</span>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal reveal-delay-1">
+                        <div class="skill-cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+                        <h3>Programming</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag featured">Python</span>
+                            <span class="skill-tag">C</span>
+                            <span class="skill-tag">C++</span>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal reveal-delay-2">
+                        <div class="skill-cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+                        <h3>ML &amp; Deep Learning</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag featured">Scikit-learn</span>
+                            <span class="skill-tag">TensorFlow</span>
+                            <span class="skill-tag">Regression</span>
+                            <span class="skill-tag">Classification</span>
+                            <span class="skill-tag">Feature Engineering</span>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal reveal-delay-1">
+                        <div class="skill-cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
+                        <h3>Data Visualization &amp; BI</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag featured">Tableau</span>
+                            <span class="skill-tag">Matplotlib</span>
+                            <span class="skill-tag">Seaborn</span>
+                            <span class="skill-tag">Streamlit</span>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal reveal-delay-2">
+                        <div class="skill-cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+                        <h3>Tools &amp; Platforms</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Jupyter Notebook</span>
+                            <span class="skill-tag">Google Colab</span>
+                            <span class="skill-tag">Git &amp; GitHub</span>
+                            <span class="skill-tag">Excel</span>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal reveal-delay-3">
+                        <div class="skill-cat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+                        <h3>Coursework</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Data Structures &amp; Algo</span>
+                            <span class="skill-tag">Machine Learning</span>
+                            <span class="skill-tag">Probability &amp; Stats</span>
+                            <span class="skill-tag">DBMS</span>
+                            <span class="skill-tag">OOP</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="experience" class="experience section bg-light">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Education &amp; Activities</h2>
+                </div>
+                <div class="exp-grid">
+                    <div class="timeline">
+                        <div class="timeline-item reveal reveal-delay-1">
+                            <div class="timeline-dot active"></div>
+                            <div class="timeline-content">
+                                <div class="timeline-badge">Current</div>
+                                <h4>Bachelor of Technology &mdash; CSE</h4>
+                                <p class="timeline-org">Indraprastha Institute of Technology and Management (IITM)</p>
+                                <p class="timeline-meta">2023 &ndash; 2027 &middot; Delhi, India</p>
+                                <ul class="timeline-points">
+                                    <li>Data Structures &amp; Algorithms, Machine Learning, Probability &amp; Statistics</li>
+                                    <li>Database Management Systems, Object Oriented Programming</li>
+                                </ul>
+                                <div class="timeline-tags">
+                                    <span>Hackathons</span>
+                                    <span>Matrix 1.0 &amp; 2.0</span>
+                                    <span>SIH-25</span>
+                                    <span>MUN 2023</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="timeline-item reveal reveal-delay-2">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>Senior Secondary &mdash; Science (CBSE)</h4>
+                                <p class="timeline-org">Sukriti World School, Delhi</p>
+                                <p class="timeline-meta">2023 &middot; Delhi, India</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="activities-panel reveal reveal-delay-1">
+                        <h3 class="timeline-group-title">Activities &amp; Events</h3>
+                        <div class="activity-list">
+                            <div class="activity-card" id="activityMatrix1">
+                                <div class="activity-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                                <div><strong>Matrix 1.0 Hackathon</strong><p>IITM flagship hackathon &mdash; built innovative data-driven solutions.</p></div>
+                            </div>
+                            <div class="activity-card" id="activityMatrix2">
+                                <div class="activity-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+                                <div><strong>Matrix 2.0 Hackathon</strong><p>Advanced hackathon with focus on ML-based problem solving.</p></div>
+                            </div>
+                            <div class="activity-card" id="activitySIH">
+                                <div class="activity-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+                                <div><strong>Smart India Hackathon (SIH-25)</strong><p>National-level hackathon addressing real-world government challenges.</p></div>
+                            </div>
+                            <div class="activity-card" id="activityMUN">
+                                <div class="activity-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                                <div><strong>Model United Nations 2023</strong><p>Represented nations in simulated UN committees &mdash; diplomacy &amp; leadership.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+                <div class="project-grid">
+
+                    <div class="project-card featured-card reveal" id="projectHousePrice">
+                        <div class="project-card-inner">
+                            <div class="project-top">
+                                <div class="project-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+                                <div class="project-links">
+                                    <a href="https://github.com/SaumyaMalhotra" target="_blank" rel="noopener noreferrer" title="GitHub" class="proj-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+                                </div>
+                            </div>
+                            <p class="project-overline">Regression &middot; Deployment &middot; May 2026</p>
+                            <h3 class="project-title">Bangalore House Price Prediction</h3>
+                            <div class="project-description">
+                                <p>Supervised regression model predicting Bangalore house prices using location, BHK config, bathrooms. Deployed as an interactive Streamlit web app for real-time predictions.</p>
+                            </div>
+                            <div class="project-achievements">
+                                <div class="achievement">&#10003; Handled missing values &amp; outliers via price-per-sqft analysis</div>
+                                <div class="achievement">&#10003; Engineered features; location &amp; size as top predictors</div>
+                                <div class="achievement">&#10003; Live interactive Streamlit deployment</div>
+                            </div>
+                            <ul class="project-tech-list">
+                                <li>Python</li><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li><li>Streamlit</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal reveal-delay-1" id="projectChurn">
+                        <div class="project-card-inner">
+                            <div class="project-top">
+                                <div class="project-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+                                <div class="project-links">
+                                    <a href="https://github.com/SaumyaMalhotra" target="_blank" rel="noopener noreferrer" title="GitHub" class="proj-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+                                </div>
+                            </div>
+                            <p class="project-overline">Classification &middot; Analytics &middot; Jan 2026</p>
+                            <h3 class="project-title">Customer Churn Prediction &amp; Analysis</h3>
+                            <div class="project-description">
+                                <p>Classification model to predict customer churn and surface behavioral drivers of retention. Tableau dashboards for stakeholder decision-making.</p>
+                            </div>
+                            <div class="project-achievements">
+                                <div class="achievement">&#10003; Month-to-month contracts = strongest churn predictor</div>
+                                <div class="achievement">&#10003; Tableau dashboards for actionable retention recommendations</div>
+                            </div>
+                            <ul class="project-tech-list">
+                                <li>Python</li><li>Scikit-learn</li><li>Matplotlib</li><li>Seaborn</li><li>Tableau</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal reveal-delay-2" id="projectNetflix">
+                        <div class="project-card-inner">
+                            <div class="project-top">
+                                <div class="project-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg></div>
+                                <div class="project-links">
+                                    <a href="https://github.com/SaumyaMalhotra/Netflix_DA" target="_blank" rel="noopener noreferrer" title="GitHub" class="proj-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+                                </div>
+                            </div>
+                            <p class="project-overline">EDA &middot; Visualization &middot; Feb 2025</p>
+                            <h3 class="project-title">Netflix Content &amp; Viewer Trends Analysis</h3>
+                            <div class="project-description">
+                                <p>Large-scale Netflix content analysis uncovering genre trends and viewer engagement insights. Drama, Comedy &amp; Action found to be top engagement drivers.</p>
+                            </div>
+                            <div class="project-achievements">
+                                <div class="achievement">&#10003; Drama, Comedy &amp; Action = top engagement genres</div>
+                                <div class="achievement">&#10003; Tableau visualizations supporting content planning</div>
+                            </div>
+                            <ul class="project-tech-list">
+                                <li>Python</li><li>Pandas</li><li>Matplotlib</li><li>Tableau</li><li>EDA</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal reveal-delay-3" id="projectStudent">
+                        <div class="project-card-inner">
+                            <div class="project-top">
+                                <div class="project-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
+                                <div class="project-links">
+                                    <a href="https://github.com/SaumyaMalhotra/Student_Data_Analysis" target="_blank" rel="noopener noreferrer" title="GitHub" class="proj-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+                                </div>
+                            </div>
+                            <p class="project-overline">EDA &middot; Dashboards</p>
+                            <h3 class="project-title">Student Performance Data Analysis</h3>
+                            <div class="project-description">
+                                <p>Analysed student performance data to identify trends affecting academic outcomes. Created decision-friendly dashboards using EDA with Python and Tableau.</p>
+                            </div>
+                            <ul class="project-tech-list">
+                                <li>Python</li><li>Tableau</li><li>Data Cleaning</li><li>EDA</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal reveal-delay-1" id="projectZeroKaata">
+                        <div class="project-card-inner">
+                            <div class="project-top">
+                                <div class="project-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="12" y1="2" x2="12" y2="22"/></svg></div>
+                                <div class="project-links">
+                                    <a href="https://zerokaatasm.netlify.app/" target="_blank" rel="noopener noreferrer" title="Live Demo" class="proj-link"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg></a>
+                                </div>
+                            </div>
+                            <p class="project-overline">Web App &middot; Live Demo</p>
+                            <h3 class="project-title">Zero Kaata (Tic-Tac-Toe)</h3>
+                            <div class="project-description">
+                                <p>Fully responsive browser-based Tic-Tac-Toe game with interactive UI and smooth gameplay logic. Live at zerokaatasm.netlify.app.</p>
+                            </div>
+                            <ul class="project-tech-list">
+                                <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="projects-cta reveal">
+                    <a href="https://github.com/SaumyaMalhotra" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-large" id="viewAllProjectsBtn">
+                        View All Projects on GitHub
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact section bg-light">
+            <div class="container">
+                <div class="section-header reveal text-center">
+                    <h2 class="section-title centered-title">Get In Touch</h2>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <p class="contact-intro">I am currently looking for new opportunities &mdash; whether it is an internship or an entry-level data analyst position. My inbox is always open!</p>
+                        <div class="contact-cards">
+                            <a href="mailto:saumyamalhotra931@gmail.com" class="contact-card" id="contactEmailCard">
+                                <div class="contact-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                                <div><strong>Email</strong><span>saumyamalhotra931@gmail.com</span></div>
+                            </a>
+                            <a href="https://www.linkedin.com/in/saumyamalhotra22/" target="_blank" rel="noopener noreferrer" class="contact-card" id="contactLinkedInCard">
+                                <div class="contact-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+                                <div><strong>LinkedIn</strong><span>/in/saumyamalhotra22</span></div>
+                            </a>
+                            <a href="https://github.com/SaumyaMalhotra" target="_blank" rel="noopener noreferrer" class="contact-card" id="contactGithubCard">
+                                <div class="contact-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg></div>
+                                <div><strong>GitHub</strong><span>SaumyaMalhotra</span></div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrapper reveal reveal-delay-1">
+                        <form class="contact-form" id="contactForm" action="mailto:saumyamalhotra931@gmail.com" method="post" enctype="text/plain" autocomplete="on">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactName">Name</label>
+                                    <input type="text" id="contactName" name="Name" placeholder="Your name" autocomplete="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactEmail">Email</label>
+                                    <input type="email" id="contactEmail" name="Email" placeholder="your@email.com" autocomplete="email" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactSubject">Subject</label>
+                                <input type="text" id="contactSubject" name="Subject" placeholder="What is this about?" autocomplete="off">
+                            </div>
+                            <div class="form-group">
+                                <label for="contactMessage">Message</label>
+                                <textarea id="contactMessage" name="Message" rows="5" placeholder="Tell me about the opportunity..." autocomplete="off" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-large btn-block" id="sendMessageBtn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo">SM</span>
+                    <p>Data Analyst &middot; Aspiring Data Scientist &middot; Delhi, India</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://github.com/SaumyaMalhotra" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/saumyamalhotra22/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="mailto:saumyamalhotra931@gmail.com">Email</a>
+                    <a href="Saumya_Malhotra_Resume_.pdf" download>Resume</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">Designed &amp; Built by <strong>Saumya Malhotra</strong> &copy; <span id="year"></span></p>
+                <p class="footer-note">Built with Python &amp; passion for data.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
